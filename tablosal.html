@@ -1,118 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form Ödevi</title>
+    <title>Form Assignment</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+            max-width: 680px;
+            margin: 24px auto;
+            padding: 0 16px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 8px 6px;
+            vertical-align: middle;
+        }
+        td:first-child {
+            width: 24%;
+        }
+
+        select,
+        textarea {
+            width: 100%;
+            padding: 7px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+    </style>
+
+
 </head>
 <body>
-    <form action="veri.html" method="get">
+    <h1 align="center">Example Form</h1>
+    <form action="veri.html" method="post">
         <table>
             <tr>
-                <td><label for="name">First Name:</label></td>
-                <td><input type="text" name="name" required placeholder="First Name Here"></td>
+                <td>First Name:</td>
+                <td><input type="text" name="first_name" required placeholder="First Name Here"></td>
             </tr>
 
-
             <tr>
-                <td><label for="email">Email:</label></td>
+                <td>Email:</td>
                 <td><input type="email" name="email" required placeholder="This text is called 'placeholder'"></td>
             </tr>
 
-
             <tr>
-                <td colspan="2"><input type="text" value="only read" readonly></td>
+                <td colspan="2"><input type="text" name="readonly_field" value="Read-only value" readonly></td>
             </tr>
 
-
             <tr>
-                <td><label for="password">Password:</label></td>
-                <td><input type="password" name="password" required placeholder="Will show **********"</td>
+                <td>Password:</td>
+                <td><input type="password" name="password" required placeholder="Will show **********"></td>
             </tr>
-
 
             <tr>
                 <td colspan="2"><input type="text" value="Disabled field. User can't modify the value here." disabled></td>
             </tr>
+
             <tr>
-                <td><label for="country">Country:</label></td>
-                <td><input type="radio" name="country" value="France">France</td>
-                <td><input type="radio" name="country" value="Germany">Germany</td>
-                <td><input type="radio" name="country" value="Italy">Italy</td>
-                <td><input type="radio" name="country" value="Spain">Spain</td>
-                <td><input type="radio" name="country" value="Portugal">Portugal</td>
+                <td>Country:</td>
+                <td>
+                    <label><input type="radio" name="country" value="France"> France</label>
+                    <label><input type="radio" name="country" value="Germany"> Germany</label>
+                    <label><input type="radio" name="country" value="Italy"> Italy</label>
+                    <label><input type="radio" name="country" value="Spain"> Spain</label>
+                    <label><input type="radio" name="country" value="Portugal"> Portugal</label>
+                </td>
             </tr>
 
-
             <tr>
-                <td><label for="languages">Languages:</label></td>
-                <td><input type="checkbox" name="languages" value="English"> English</td>
-                <td><input type="checkbox" name="languages" value="French"> French</td>
-                <td><input type="checkbox" name="languages" value="German"> German</td>
-                <td><input type="checkbox" name="languages" value="Spanish"> Spanish</td>
-                <td><input type="checkbox" name="languages" value="Italian"> Italian</td>
+                <td>Languages:</td>
+                <td>
+                    <label><input type="checkbox" name="languages" value="English"> English</label>
+                    <label><input type="checkbox" name="languages" value="French"> French</label>
+                    <label><input type="checkbox" name="languages" value="German"> German</label>
+                    <label><input type="checkbox" name="languages" value="Spanish"> Spanish</label>
+                    <label><input type="checkbox" name="languages" value="Italian"> Italian</label>
+                </td>
             </tr>
 
-
             <tr>
-                <td><label for="zodiac">Zodiac Sign:</label></td>
-                <td><select name="zodiac">
-                    <option value="aries">Aries</option>
-                    <option value="taurus">Taurus</option>
-                    <option value="gemini">Gemini</option>
-                    <option value="cancer">Cancer</option>
-                    <option value="leo">Leo</option>
-                    <option value="virgo">Virgo</option>
-                    <option value="libra">Libra</option>
-                    <option value="scorpio">Scorpio</option>
-                    <option value="sagittarius">Sagittarius</option>
-                    <option value="capricorn">Capricorn</option>
-                    <option value="aquarius">Aquarius</option>
-                    <option value="pisces">Pisces</option>
-                </select>
+                <td>Zodiac Sign:</td>
+                <td>
+                    <select name="zodiac">
+                        <option value="aries">Aries</option>
+                        <option value="taurus">Taurus</option>
+                        <option value="gemini">Gemini</option>
+                        <option value="cancer">Cancer</option>
+                        <option value="leo">Leo</option>
+                        <option value="virgo">Virgo</option>
+                        <option value="libra">Libra</option>
+                        <option value="scorpio">Scorpio</option>
+                        <option value="sagittarius">Sagittarius</option>
+                        <option value="capricorn">Capricorn</option>
+                        <option value="aquarius">Aquarius</option>
+                        <option value="pisces">Pisces</option>
+                    </select>
+                </td>
             </tr>
 
-
             <tr>
-                <td><label for="date">Date:</label></td>
+                <td>Date:</td>
                 <td><input type="date" name="date"></td>
             </tr>
+
             <tr>
-                <td><label for="color">Color:</label></td>
+                <td>Color:</td>
                 <td><input type="color" name="color"></td>
             </tr>
 
-
             <tr>
-                <td><label for="select a file">Select a File:</label></td>
-                <td><input type="file" name="file"</td>
+                <td>Select a File:</td>
+                <td><input type="file" name="file"></td>
             </tr>
 
+            <tr>
+                <td>Number:</td>
+                <td><input type="number" name="number" min="1" max="15"></td>
+            </tr>
 
             <tr>
-                <td><label for="number">Number:</label></td>
-                <td></td>
+                <td>Range:</td>
+                <td><input type="range" name="range" min="1" max="15"></td>
             </tr>
+
             <tr>
-                <td></td>
-                <td></td>
+                <td>Search Google:</td>
+                <td><input type="search" name="search"></td>
             </tr>
+
             <tr>
-                <td></td>
-                <td></td>
+                <td>Add your homepage:</td>
+                <td><input type="url" name="website"></td>
             </tr>
+
             <tr>
-                <td></td>
-                <td></td>
+                <td colspan="2">
+                    Write a longer description:<br>
+                    <textarea name="description" placeholder="Write a longer description here..."></textarea>
+                </td>
             </tr>
+
             <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
+                <td colspan="2">
+                    <button type="submit" class="btn-submit">Submit</button>
+                    <button type="reset" class="btn-reset">Reset</button>
+                </td>
             </tr>
         </table>
+    </form>
 </body>
 </html>

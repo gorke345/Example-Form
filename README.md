@@ -36,7 +36,7 @@ Hides the characters while typing to keep password private.
 
 - ### select & option
 
-Creates a dropdown menu. <select> builds the list, and each <option> inside it is a slectable choice
+Creates a dropdown menu. select builds the list, and each option inside it is a slectable choice
 
 - ### date
 
